@@ -49,7 +49,7 @@ a2enmod mpm_prefork php7.X</pre></div>
 <h3 id="fedora">Fedora</h3>
 <p>The following has been tested with Fedora 27.</p>
 <ul><li>Install the required packages :</li>
-<div class="codehilite"><pre><span></span>dnf install httpd php php-soap php-xml</pre></div>
+<div class="codehilite"><pre><span></span>dnf install httpd php php-json php-soap php-xml</pre></div>
 <li>To enable apache php module, you have to edit the file /etc/httpd/conf.modules.d/00-mpm.conf. Comment or uncomment the relevant lines so that this file contains : </li>
 <div class="codehilite"><pre><span></span>LoadModule mpm_event_module modules/mod_mpm_event.so
 #LoadModule mpm_prefork_module modules/mod_mpm_prefork.so</pre></div>
