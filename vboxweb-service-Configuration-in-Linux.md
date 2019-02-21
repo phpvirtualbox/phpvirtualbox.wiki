@@ -2,7 +2,7 @@
 
 <p>In order to start vboxwebsrv, the file <em>/etc/default/virtualbox</em> must exist with correct settings.</p>
 
-<p><B>Note :</B> If you have installed the VirtualBox package provided with your Linux distribution, the init script or the systemd service file may have a different name or a different location. Moreover, if your Linux distribution use systemd as service manager, your vboxwebsrv systemd service file may ignore the file <em>/etc/default/virtualbox</em>. This is the case with the default systemd service file provided with Arch Linux or Ubuntu.</p>
+<p><B>Note :</B><i> If you have installed the VirtualBox package provided with your Linux distribution, the init script or the systemd service file may have a different name or a different location. Moreover, if your Linux distribution use systemd as service manager, your vboxwebsrv systemd service file may ignore the file <em>/etc/default/virtualbox</em>, resulting in an <a href="https://github.com/phpvirtualbox/phpvirtualbox/wiki/Common-phpVirtualBox-Errors-and-Issues#could-not-connect-to-host">Could not connect to host</a> error. This is the case with the default systemd service file provided with Arch Linux or Ubuntu.</i></p>
 
 <p>While there may be numerous ways to configure vboxwebsrv, this document aims to keep it simple and suppose you installed the official VirtualBox package.
 If the file <em>/etc/default/virtualbox</em> does not exist on your system, create it now. This file has the format:</p>
