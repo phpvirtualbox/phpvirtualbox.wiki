@@ -49,7 +49,8 @@ VBoxManage setproperty websrvauthlibrary default
 
 
 <h2 id="could-not-connect-to-host">Could not connect to host</h2>
-<p>This indicates that phpVirtualBox could not connect to the vboxwebsrv server. Either the <em>location</em> setting in config.php is wrong, <em>vboxwebsrv</em> is not running on the VirtualBox host, or SELinux is blocking access to vboxwebsrv. If you have SELinux enabled, see:</p>
+<p><div class="codehilite"><pre>Could not connect to host (http://127.0.0.1:18083/)</pre></div>
+This indicates that phpVirtualBox could not connect to the vboxwebsrv server. Either the <em>location</em> setting in config.php is wrong, <em>vboxwebsrv</em> is not running on the VirtualBox host, or SELinux is blocking access to vboxwebsrv. If you have SELinux enabled, see:</p>
 <p><a href="https://github.com/phpvirtualbox/phpvirtualbox/wiki#selinux-considerations/">https://github.com/phpvirtualbox/phpvirtualbox/wiki#selinux-considerations</a></p>
 <h2 id="looks-like-we-got-no-xml-document">looks like we got no XML document</h2>
 <p>This message occurs when the $location setting in config.php is incorrect. The most common cause is that it is set to the location of phpVirtualBox rather than the SOAP URL of vboxwebsrv.</p>
