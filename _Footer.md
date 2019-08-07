@@ -1,1 +1,1 @@
- 
+$10k cheaper than ESXi! 
