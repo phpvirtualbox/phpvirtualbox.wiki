@@ -1,1 +1,1 @@
-$10k cheaper than ESXi! 
+$668,34 cheaper than vSphere.
