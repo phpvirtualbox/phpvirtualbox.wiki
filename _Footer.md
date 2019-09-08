@@ -1,1 +1,0 @@
-$803,30 cheaper than vSphere.
