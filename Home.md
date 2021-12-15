@@ -122,7 +122,7 @@
 
 <h4 id="windows-wsl">Using Windows Services for Linux (WSL)</h4>
 <p>**As yet currently untested**</p>
-<p>See [issue #293](https://github.com/phpvirtualbox/phpvirtualbox/issues/293) for current discussion.</p>
+<p>See <a href=https://github.com/phpvirtualbox/phpvirtualbox/issues/293">issue #293</a> for current discussion.</p>
 
 <h3 id="os-x">OS X</h3>
 <p>In OS X, start Terminal (usually located in Applications -&gt; Utilities) and enter the following commands:</p>
