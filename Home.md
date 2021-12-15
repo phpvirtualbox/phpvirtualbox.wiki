@@ -115,13 +115,15 @@
 <p>On Windows (assuming your VirtualBox installation is located in C:\Program Files\Oracle\VirtualBox), the following command will start vboxwebsrv:</p>
 <div class="codehilite"><pre><span></span>   "%ProgramFiles%\Oracle\VirtualBox\vboxwebsrv.exe" -H 127.0.0.1 &gt;nul
 </pre></div>
+
+<p>Note that <em>&gt;nul</em> is needed so that vboxwebsrv does not send its output to the command prompt window. Without it, performance will be severely degraded.</p>
+<p>User-contributed documentation on setting up vboxwebsrv.exe to start when your computer boots can be found <a href="https://github.com/phpvirtualbox/phpvirtualbox/wiki/Windows-7---2008---Service">Windows 7 2008 +
+ Service</a>.</p>
+
 <h4 id="windows-wsl">Using Windows Services for Linux (WSL)</h4>
 <p>**As yet currently untested**</p>
 <p>See [issue #293](https://github.com/phpvirtualbox/phpvirtualbox/issues/293) for current discussion.</p>
 
-<p>Note that <em>&gt;nul</em> is needed so that vboxwebsrv does not send its output to the command prompt window. Without it, performance will be severely degraded.</p>
-<p>User-contributed documentation on setting up vboxwebsrv.exe to start when your computer boots can be found <a class="" href="https://github.com/phpvirtualbox/phpvirtualbox/wiki/Windows-7---2008---Service">Windows 7 2008 +
- Service</a>.</p>
 <h3 id="os-x">OS X</h3>
 <p>In OS X, start Terminal (usually located in Applications -&gt; Utilities) and enter the following commands:</p>
 <div class="codehilite"><pre><span></span>  cd /Applications/VirtualBox.app/Contents/MacOS
