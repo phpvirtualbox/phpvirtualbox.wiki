@@ -12,7 +12,12 @@
 <li><a href="#virtualbox-3x-ose-note">VirtualBox 3.x OSE Note</a></li>
 <li><a href="#linux">Linux</a></li>
 <li><a href="#solaris">Solaris</a></li>
-<li><a href="#windows">Windows</a></li>
+<li><a href="#windows">Windows</a>
+    <ul>
+        <li><a href="#windows-native">Using native Virtualbox and IIS</a></li>
+        <li><a href="#windows-wsl">Using Windows Services for Linux (WSL)</a></li>
+    </ul>
+</li>
 <li><a href="#os-x">OS X</a></li>
 </ul>
 </li>
@@ -106,10 +111,13 @@
 
 <p>Solaris users will also have to follow the same instructions outlined in the VirtualBox OSE section above, or vboxwebsrv will fail to authenticate.</p>
 <h3 id="windows">Windows</h3>
+<h4 id="windows-native">Using Windows Native Installation</h4>
 <p>On Windows (assuming your VirtualBox installation is located in C:\Program Files\Oracle\VirtualBox), the following command will start vboxwebsrv:</p>
 <div class="codehilite"><pre><span></span>   "%ProgramFiles%\Oracle\VirtualBox\vboxwebsrv.exe" -H 127.0.0.1 &gt;nul
 </pre></div>
-
+<h4 id="windows-wsl">Using Windows Services for Linux (WSL)</h4>
+<p>**As yet currently untested**</p>
+<p>See [issue #293](https://github.com/phpvirtualbox/phpvirtualbox/issues/293) for current discussion.</p>
 
 <p>Note that <em>&gt;nul</em> is needed so that vboxwebsrv does not send its output to the command prompt window. Without it, performance will be severely degraded.</p>
 <p>User-contributed documentation on setting up vboxwebsrv.exe to start when your computer boots can be found <a class="" href="https://github.com/phpvirtualbox/phpvirtualbox/wiki/Windows-7---2008---Service">Windows 7 2008 +
