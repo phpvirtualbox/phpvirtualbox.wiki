@@ -34,7 +34,7 @@
 </li>
 </ul>
 </li>
-<li><a href="#faq">FAQs</a></li>
+<li><a href="#faqs">FAQs</a></li>
 <li><a href="#getting-help">Getting Help</a></li>
 <li><a href="#upgrading-phpvirtualbox">Upgrading phpVirtualBox</a><ul>
 <li><a href="#upgrading-from-virtualbox-3x-to-4x">Upgrading from VirtualBox 3.x to 4.x</a></li>
