@@ -34,6 +34,7 @@
 </li>
 </ul>
 </li>
+<li><a href="#faq">FAQs</a></li>
 <li><a href="#getting-help">Getting Help</a></li>
 <li><a href="#upgrading-phpvirtualbox">Upgrading phpVirtualBox</a><ul>
 <li><a href="#upgrading-from-virtualbox-3x-to-4x">Upgrading from VirtualBox 3.x to 4.x</a></li>
@@ -205,6 +206,20 @@
 <li><a class="" href="https://github.com/phpvirtualbox/phpvirtualbox/wiki/Advanced-Settings">Enabling Advanced Settings in phpVirtualBox</a></li>
 <li><a class="" href="https://github.com/phpvirtualbox/phpvirtualbox/wiki/Multiple-Server-Configuration">Multiple Server Configuration</a></li>
 </ul>
+<h1 id="faqs">FAQs</h1>
+<h3>Why does the Flash console no longer work?</h3>
+<p>Because most (all?) web browsers decided that:
+<ol>
+<li>Macromedia (Adobe) Flash was very old, and a security risk, and removed support for it (and rightly so, as it's been replaced with a very useful HTML5 element "canvas".</li>
+<li>web applications shouldn't be using ports other than 80 and 443  (The RDP protocol that flash used is TCP port 3389).</li>
+</ol>
+</p>
+<h3>Can't the project just use an HTML5 web canvas instead of Flash?</h3>
+<p>No, because the problem isn't just about the front-end, it's about maintaining a connection between your browser and the RDP server.  Since port 3389 is also blocked, the only solution to this is to provide a relay through port 443 or 80, both of which are already in use.</p>
+
+<h3>Why not just use RDP proxy websockets like Proxmox or Apache Guacamole?</h3>
+<p>Because that requires a long-running server-side process which is not PHP and won't work unless you have root access to your server. (At which point I'd recommend Guacamole or Proxmox anyway as they're both great products.)  Not being PHP puts it outside the scope of PHPVirtualBox.</p>
+
 <h1 id="getting-help">Getting Help</h1>
 <p>Please see the <a class="" href="https://github.com/phpvirtualbox/phpvirtualbox/wiki/Common-phpVirtualBox-Errors-and-Issues">Common Errors and Issues</a> wiki page first!</p>
 <p>If your error or issue is not listed, please use the <a class="" href="https://sourceforge.net/p/phpvirtualbox/discussion/">Forums</a>.</p>
