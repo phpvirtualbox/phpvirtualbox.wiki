@@ -210,7 +210,7 @@
 <h3>Why does the Flash console no longer work?</h3>
 <p>Because most (all?) web browsers decided that:
 <ol>
-<li>Macromedia (Adobe) Flash was very old, and a security risk, and removed support for it (and rightly so, as it's been replaced with a very useful HTML5 element "canvas".)</li>
+<li>Macromedia (Adobe) Flash was very old, and a security risk, and removed support for it (and rightly so, as it's been replaced with a very useful HTML5 element "canvas").</li>
 <li>web applications shouldn't be using ports other than 80 and 443  (The RDP protocol that flash used is TCP port 3389).</li>
 </ol>
 </p>
